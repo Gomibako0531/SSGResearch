@@ -1,5 +1,13 @@
 # 動画解析による生徒の授業参加状態数値化システムの開発
 
+## ポスター/Poster
+
+[ASMSISF_Poster.pdf](https://github.com/user-attachments/files/35790303/ASMSISF_Poster.pdf)
+
+[Fujita Ryusei posterJSSF.pdf](https://github.com/user-attachments/files/35790184/Fujita.Ryusei.posterJSSF.pdf)
+
+[Singapore_Poster_Final.pdf](https://github.com/user-attachments/files/35790198/Singapore_Poster_Final.pdf)
+
 ## 概要
 日本は教員の過重労働が問題となっている国の一つです。本研究は、教員の負担を軽減することを目的として開発されました。システムは二つのプロジェクトにより構成されています。
 * **第1プロジェクト:** 教室における出欠を瞬時に取得します。
